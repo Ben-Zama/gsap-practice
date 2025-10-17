@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+body {
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
